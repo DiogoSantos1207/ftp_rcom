@@ -1,10 +1,7 @@
 #ifndef CLIENT_TCP_H
 #define CLIENT_TCP_H
 
-/**
- * Open a TCP connection to `ip`:`port`.
- * Returns the connected socket descriptor, or -1 on failure.
- */
+/* returns the socket fd or -1 */
 int tcp_connect(const char *ip, int port);
 
 #endif

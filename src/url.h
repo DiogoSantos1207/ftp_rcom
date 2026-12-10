@@ -10,15 +10,11 @@ typedef struct {
     char user[URL_FIELD_MAX];
     char password[URL_FIELD_MAX];
     char host[URL_FIELD_MAX];
-    char path[URL_PATH_MAX];      /* path on the server, e.g. "pub/README" */
-    char filename[URL_FIELD_MAX]; /* last part of the path, e.g. "README" */
+    char path[URL_PATH_MAX];      /* ex: pub/README */
+    char filename[URL_FIELD_MAX]; /* ex: README */
 } url_t;
 
-/**
- * Split an FTP URL (RFC1738) into its parts.
- * Without "<user>:<password>@" the anonymous login is used.
- * Returns 0 on success, -1 if the URL is invalid.
- */
+/* returns 0 if ok, -1 if the url is invalid. uses anonymous login if there's no user */
 int parse_url(const char *text, url_t *url);
 
 #endif

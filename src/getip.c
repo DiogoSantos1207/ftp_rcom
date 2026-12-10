@@ -1,7 +1,4 @@
-/**
- * Adapted from the FEUP example getip.c: the gethostbyname() lookup is the
- * same, turned into a function that returns the address instead of printing it.
- */
+/* based on the getip.c example given in the lab */
 #include <stdio.h>
 #include <netdb.h>
 #include <netinet/in.h>
